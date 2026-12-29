@@ -1,0 +1,17 @@
+REFUND POLICY
+
+FAILED PAYMENT REFUNDS
+
+If a payment fails but the customer's account was debited, the amount is automatically reversed.
+
+Automatic reversal normally takes 3 to 5 business days.
+
+Customers should not request a manual refund immediately after a failed transaction.
+
+If the amount has not been reversed after 5 business days, the customer can contact support and a support ticket may be created.
+
+PENDING TRANSACTIONS
+
+Pending transactions should not be manually refunded while the transaction is still being processed.
+
+The transaction should first reach a final state such as SUCCESS or FAILED.

@@ -1,0 +1,23 @@
+SUPPORT POLICY
+
+Customers can create a support request for payment issues.
+
+A support ticket should include:
+
+Transaction ID
+Customer issue
+Transaction amount if available
+Current transaction status
+Description of the problem
+
+HIGH PRIORITY CASES
+
+A case can be considered high priority when:
+
+The expected refund period has already passed.
+The customer reports an incorrect debit.
+There is a suspected duplicate transaction.
+
+NORMAL PRIORITY CASES
+
+General payment questions and recently failed transactions can normally be handled as normal priority cases.

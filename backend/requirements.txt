@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+ollama
+langchain-text-splitters
+sentence-transformers
+numpy
+pydantic

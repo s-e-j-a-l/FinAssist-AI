@@ -1,0 +1,9 @@
+FAILED PAYMENT POLICY
+
+A failed payment means that the payment was not successfully completed.
+
+If the account was debited even though the transaction failed, the amount should normally be automatically reversed.
+
+The customer should retain the transaction ID.
+
+If the reversal does not occur within the expected refund period, customer support can investigate the transaction.

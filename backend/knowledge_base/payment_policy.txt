@@ -1,0 +1,16 @@
+PAYMENT POLICY
+
+Payments can have one of the following statuses:
+
+SUCCESS:
+The payment has been successfully completed and the merchant has received confirmation.
+
+PENDING:
+The payment is still being processed. Customers should wait for the transaction to reach a final state.
+
+FAILED:
+The payment did not complete successfully.
+
+If a payment fails after the customer's account was debited, the amount is normally automatically reversed according to the refund policy.
+
+Customers should provide their transaction ID when contacting support.
